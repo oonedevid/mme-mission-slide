@@ -20,8 +20,15 @@ serves the repository root as-is.
 
 - **CLI:** `npx vercel deploy --prod --yes` (after `npx vercel login`, or with `VERCEL_TOKEN` set).
   `vercel.json` keeps `/locales/*` revalidated and caches `/assets/*` + `/public/images/*` for 7 days.
-- **Git integration:** import `oonedevid/mme-mission-slide` at https://vercel.com/new — no framework
-  preset, no build command, output directory = repository root, then every push to `main` auto-deploys.
+- **Git integration:** import `oonedevid/mme-mission-slide` at https://vercel.com/new, then every push to
+  `main` auto-deploys. No framework preset and no build command.
+
+> **Why `"outputDirectory": "."` is required in `vercel.json`:** for the “Other” framework preset, Vercel
+> serves the `public/` folder as the site when it exists. This repo keeps the screenshots in
+> `public/images/…` while `index.html` lives at the repository root, so without the override Vercel
+> publishes only `public/` and every URL returns `404 NOT_FOUND`. If you configure the project manually in
+> the dashboard instead, enable **Output Directory → Override** and set it to `.` (repository root).
+> Also make sure **Root Directory** is empty (repo root), not `public`.
 
 > New here? Open **`index.html`** (or the live link above). The earlier 12-slide strategic plan sample
 > deck is kept as [`strategy-sample.html`](strategy-sample.html).
