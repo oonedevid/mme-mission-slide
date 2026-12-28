@@ -10,8 +10,11 @@ collecting and returning the stamped document set.
 - **Dark / light theme** switch, MME seal branding, slide overview, deep links, keyboard + touch navigation.
 - **No build step, no framework** — plain HTML/CSS/JS, works by double-clicking `index.html`.
 
-> New here? Open **`index.html`**. The earlier 12-slide strategic plan sample deck is kept as
-> [`strategy-sample.html`](strategy-sample.html).
+**▶ Live presentation (GitHub Pages):** https://oonedevid.github.io/mme-mission-slide/
+**Repository:** https://github.com/oonedevid/mme-mission-slide
+
+> New here? Open **`index.html`** (or the live link above). The earlier 12-slide strategic plan sample
+> deck is kept as [`strategy-sample.html`](strategy-sample.html).
 
 ---
 
