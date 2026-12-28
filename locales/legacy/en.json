@@ -1,0 +1,221 @@
+{
+  "meta": {
+    "lang": "en",
+    "title": "Ministry of Mines and Energy — Strategic Plan 2027–2030",
+    "description": "Ministry of Mines and Energy — Strategic Plan 2027–2030. An interactive HTML slide presentation with twelve sample layouts, Khmer and English localization, and dark and light themes."
+  },
+  "ui": {
+    "brandName": "Ministry of Mines and Energy",
+    "brandSub": "Strategic Plan · 2027–2030",
+    "topbarMeta": "Strategic Planning Workshop · Dec 2026",
+    "hintNav": "navigate",
+    "hintOverview": "overview",
+    "hintFullscreen": "fullscreen",
+    "prevLabel": "Previous slide",
+    "prevTitle": "Previous (←)",
+    "nextLabel": "Next slide",
+    "nextTitle": "Next (→)",
+    "dotsLabel": "Slide progress",
+    "overviewLabel": "Slide overview",
+    "overviewTitle": "Overview (O)",
+    "fsEnter": "Enter fullscreen",
+    "fsExit": "Exit fullscreen",
+    "fsTitle": "Fullscreen (F)",
+    "themeToLight": "Switch to light theme",
+    "themeToDark": "Switch to dark theme",
+    "themeTitle": "Light / dark theme (D)",
+    "langLabel": "Language",
+    "rotateHint": "Rotate your device for a larger view",
+    "overviewHeading": "Slide overview",
+    "overviewHint": "Pick a slide to jump · Esc to close",
+    "close": "Close",
+    "goToSlide": "Go to slide {n}: {label}",
+    "openSlide": "Open slide {n}: {label}"
+  },
+  "slides": {
+    "cover": {
+      "label": "Cover",
+      "eyebrow": "Strategic Plan · 2027–2030",
+      "title": "Power the future,<br><em class='serif'>responsibly.</em>",
+      "lede": "Secure, affordable, and clean energy for every home — and responsible mining that earns lasting trust.",
+      "metaName": "Ministry of Mines and Energy",
+      "metaSub": "Strategic Plan 2027–2030 · December 2026",
+      "chip": "Renewables <b>62%</b> of generation",
+      "cardLabel": "Electricity access",
+      "cardStatus": "On track",
+      "cardTitle": "Villages electrified",
+      "cardMetaLeft": "98% connected",
+      "cardMetaRight": "Goal 99% by 2030"
+    },
+    "agenda": {
+      "label": "Agenda",
+      "eyebrow": "Agenda · 25 min",
+      "title": "Five chapters. <em class='serif'>One mission.</em>",
+      "note": "From where we stand today to the plan that powers the next four years.",
+      "items": [
+        { "num": "01", "title": "The context", "text": "Energy and mining today — and the pressures shaping 2030.", "tag": "3 min" },
+        { "num": "02", "title": "The vision", "text": "A clear, affordable, and sustainable future for all.", "tag": "4 min" },
+        { "num": "03", "title": "The pillars", "text": "Security, Sustainability, Prosperity — one operating rhythm.", "tag": "6 min" },
+        { "num": "04", "title": "The plan", "text": "Targets, the 2027–2030 roadmap, and how we deliver.", "tag": "8 min" },
+        { "num": "05", "title": "The commitment", "text": "What we will deliver together — and how we report it.", "tag": "4 min" }
+      ]
+    },
+    "context": {
+      "label": "The context",
+      "eyebrow": "01 — The context",
+      "title": "Demand is rising.<br><em class='serif'>Expectations</em> are too.",
+      "cards": [
+        { "num": "8.4%", "text": "average annual growth in peak electricity demand through 2030.", "src": "Illustrative · Energy outlook" },
+        { "num": "62%", "text": "of today’s electricity comes from renewable sources — hydro, solar, and biomass.", "src": "Illustrative · Generation mix" },
+        { "num": "98%", "text": "of villages are connected to the grid; reliability is the next frontier.", "src": "Illustrative · Rural electrification" }
+      ]
+    },
+    "vision": {
+      "label": "The vision",
+      "eyebrow": "02 — The vision",
+      "quoteLead": "Energy that powers every home.<br>Mining that",
+      "quoteEm": "earns lasting trust.",
+      "text": "Our mission: reliable, affordable, and sustainable energy and mineral resources that drive inclusive growth — while safeguarding people and the environment.",
+      "chips": ["Reliable", "Responsible", "Inclusive"]
+    },
+    "pillars": {
+      "label": "The pillars",
+      "eyebrow": "03 — The pillars",
+      "title": "Three pillars. <em class='serif'>One shared purpose.</em>",
+      "note": "Energy, minerals, and governance — planned together, delivered as one.",
+      "items": [
+        { "idx": "01", "title": "Security", "text": "Reliable, affordable power for households, businesses, and public services.", "link": "Generation, grids & resilience" },
+        { "idx": "02", "title": "Sustainability", "text": "Cleaner energy and responsible mining that protect people and landscapes.", "link": "Renewables & ESG standards", "featured": true },
+        { "idx": "03", "title": "Prosperity", "text": "Mineral and energy wealth turned into skills, jobs, and lasting national value.", "link": "Local value & transparency" }
+      ]
+    },
+    "delivery": {
+      "label": "How we deliver",
+      "eyebrow": "How we deliver",
+      "title": "From policy to progress in <em class='serif'>four moves.</em>",
+      "note": "One annual cycle, one shared roadmap — reviewed together, reported openly.",
+      "steps": [
+        { "title": "Plan", "text": "Set national targets and align provincial energy and mining plans.", "time": "Annual cycle" },
+        { "title": "Coordinate", "text": "Unite ministries, regulators, and partners behind one roadmap.", "time": "Monthly forum" },
+        { "title": "Deliver", "text": "Build grids, renewables, and responsible mines on time.", "time": "Quarterly milestones" },
+        { "title": "Monitor", "text": "Track results openly and adjust policy with live field data.", "time": "Live dashboard" }
+      ]
+    },
+    "targets": {
+      "label": "Targets & progress",
+      "eyebrow": "04 — Targets & progress",
+      "title": "Progress we will <em class='serif'>measure.</em>",
+      "metrics": [
+        { "to": 99, "decimals": 0, "suffix": "%", "label": "electricity access target for every village by 2030" },
+        { "to": 70, "decimals": 0, "suffix": "%", "label": "renewable share of electricity generation by 2030" },
+        { "to": 100, "decimals": 0, "suffix": "%", "label": "of mining licences in an open digital cadastre by 2028" },
+        { "to": 50, "decimals": 0, "suffix": "%", "label": "faster project approvals through one-window review" }
+      ],
+      "chart": {
+        "title": "Renewable capacity",
+        "sub": "Installed GW · actuals to 2026, targets to 2030",
+        "pill": "▲ 3× by 2030",
+        "aria": "Bar chart of installed renewable capacity rising from 2.3 gigawatts in 2023 to a target of 6.8 gigawatts in 2030",
+        "foot": "Solar and storage make up two-thirds of new capacity in the plan.",
+        "values": [2.3, 2.7, 3.2, 3.8, 4.4, 5.2, 6.0, 6.8],
+        "labels": ["2023", "2024", "2025", "2026", "2027", "2028", "2029", "2030"]
+      }
+    },
+    "roadmap": {
+      "label": "Roadmap 2027–2030",
+      "eyebrow": "Roadmap · 2027–2030",
+      "title": "Four years, <em class='serif'>one direction.</em>",
+      "note": "Every year compounds the last: foundation, expansion, integration, impact.",
+      "items": [
+        {
+          "year": "2027", "status": "In progress", "tone": "live", "theme": "Foundation", "now": true,
+          "items": ["Energy Master Plan refresh", "Digital mining cadastre", "One-window permit reviews"],
+          "foot": "Starts January 2027"
+        },
+        {
+          "year": "2028", "status": "Up next", "tone": "next", "theme": "Expansion",
+          "items": ["1.5 GW solar & storage", "Rural grid reliability", "Mine safety & ESG standards"],
+          "foot": "Starts January 2028"
+        },
+        {
+          "year": "2029", "status": "Planned", "tone": "soon", "theme": "Integration",
+          "items": ["Regional power trade links", "Smart grid & demand response", "Local mineral processing"],
+          "foot": "Starts January 2029"
+        },
+        {
+          "year": "2030", "status": "Planned", "tone": "soon", "theme": "Impact",
+          "items": ["Reliable power for every village", "70% renewable generation", "Transparent, trusted mining"],
+          "foot": "Milestone review · Dec 2030"
+        }
+      ]
+    },
+    "shift": {
+      "label": "The shift",
+      "eyebrow": "The shift",
+      "title": "The old way. <em class='serif'>The MME way.</em>",
+      "before": {
+        "tag": "Without integration",
+        "title": "Siloed, and <em class='serif'>slow.</em>",
+        "items": [
+          "Energy and mining teams work from separate data",
+          "Permits tracked across paper files and inboxes",
+          "Communities engaged late in project design",
+          "Progress reported quarterly, in static spreadsheets"
+        ],
+        "footLabel": "The cost",
+        "footValue": "Delays, duplication, and distrust"
+      },
+      "after": {
+        "tag": "With one integrated ministry",
+        "title": "Aligned, and <em class='serif'>accountable.</em>",
+        "items": [
+          "One shared platform for energy, mines, and planning",
+          "Digital permits with live status tracking",
+          "Communities consulted early, with clear benefit sharing",
+          "A live dashboard tracking every target and project"
+        ],
+        "footLabel": "The result",
+        "footValue": "Faster delivery and public trust"
+      }
+    },
+    "commitment": {
+      "label": "Our commitment",
+      "eyebrow": "05 — Our commitment",
+      "quote": "When a village gets reliable power, a mine meets world-class standards, and young engineers choose to build their careers here — <em class='serif'>that is our plan working.</em>",
+      "author": "Ministry of Mines and Energy",
+      "role": "Strategic Plan 2027–2030 · Vision statement",
+      "resultNum": "2030",
+      "resultLabel": "the future we are building"
+    },
+    "mandate": {
+      "label": "Our mandate",
+      "eyebrow": "Our mandate",
+      "title": "One ministry. <em class='serif'>Four mandates.</em>",
+      "note": "Four technical arms working as one team — from national policy to every province.",
+      "items": [
+        { "name": "Energy", "role": "General Directorate of Energy", "bio": "Electricity policy, renewable generation, grid reliability, and rural electrification." },
+        { "name": "Mines", "role": "General Department of Mineral Resources", "bio": "Geological surveys, transparent licensing, and sustainable mining value chains." },
+        { "name": "Petroleum", "role": "General Department of Petroleum", "bio": "Responsible exploration, production, and downstream petroleum management." },
+        { "name": "Planning & Digital", "role": "Planning, Statistics & ICT", "bio": "Integrated planning, open data, and digital services that keep delivery on track." }
+      ]
+    },
+    "closing": {
+      "label": "The way forward",
+      "eyebrow": "The way forward · 2027–2030",
+      "title": "Powering<br><em class='serif'>progress</em> —<br>together.",
+      "lede": "Reliable, affordable, and sustainable energy and mineral resources — for every home, community, and industry.",
+      "contacts": [
+        { "text": "mme.gov.kh", "solid": true, "arrow": true },
+        { "text": "Strategic Plan 2027–2030" }
+      ],
+      "cardTitle": "Next steps",
+      "steps": [
+        { "num": "01", "title": "Endorse the plan", "text": "Cabinet review and endorsement in Q1 2027" },
+        { "num": "02", "title": "Launch flagship programs", "text": "Solar, grid, and cadastre programs begin in Q2 2027" },
+        { "num": "03", "title": "Report progress publicly", "text": "First annual results report in January 2028" }
+      ],
+      "thanks": "Thank you",
+      "thanksSub": "— questions?"
+    }
+  }
+}

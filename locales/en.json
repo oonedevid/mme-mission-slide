@@ -1,0 +1,511 @@
+{
+  "meta": {
+    "lang": "en",
+    "title": "Mission Request System — Step-by-Step User Guide",
+    "description": "Ministry of Mines and Energy — 38-step visual guide to the in-country mission request system. English and Khmer, dark and light themes."
+  },
+  "ui": {
+    "brandName": "Ministry of Mines and Energy",
+    "brandSub": "Mission Request System · User Guide",
+    "topbarMeta": "Step-by-step guide · 38 steps",
+    "hintNav": "navigate",
+    "hintOverview": "overview",
+    "hintFullscreen": "fullscreen",
+    "prevLabel": "Previous slide",
+    "prevTitle": "Previous (←)",
+    "nextLabel": "Next slide",
+    "nextTitle": "Next (→)",
+    "dotsLabel": "Slide progress",
+    "overviewLabel": "Slide overview",
+    "overviewTitle": "Overview (O)",
+    "fsEnter": "Enter fullscreen",
+    "fsExit": "Exit fullscreen",
+    "fsTitle": "Fullscreen (F)",
+    "themeToLight": "Switch to light theme",
+    "themeToDark": "Switch to dark theme",
+    "themeTitle": "Light / dark theme (D)",
+    "langLabel": "Language",
+    "rotateHint": "Rotate your device for a larger view",
+    "overviewHeading": "Slide overview",
+    "overviewHint": "Pick a slide to jump · Esc to close",
+    "close": "Close",
+    "goToSlide": "Go to slide {n}: {label}",
+    "openSlide": "Open slide {n}: {label}",
+    "guideLabel": "Step-by-step guide",
+    "phaseLine": "Phase {num} · {name}",
+    "stepLabel": "Step {n} · {title}",
+    "stepAria": "Step {n} of {total}: {title}",
+    "stepImageAlt": "Screenshot for step {n}: {title}",
+    "stepTag": "Steps {from}–{to}",
+    "phaseJump": "Jump to step {n}",
+    "inputLabel": "Input",
+    "noStatus": ""
+  },
+  "slides": {
+    "cover": {
+      "label": "Cover",
+      "eyebrow": "User guide · Mission Request System",
+      "title": "From request to<br><em class='serif'>mission letter.</em>",
+      "lede": "A 38-step walkthrough of the in-country mission request system — every office, every click, from creating a request to collecting the stamped document set.",
+      "metaName": "Ministry of Mines and Energy",
+      "metaSub": "User guide · 6 phases · 38 steps",
+      "chip": "6 phases <b>·</b> 38 guided steps",
+      "cardLabel": "Demo request",
+      "cardStatus": "Completed",
+      "cardTitle": "MME-MS-000306",
+      "cardMetaLeft": "In-country mission",
+      "cardMetaRight": "38 steps"
+    },
+    "flow": {
+      "label": "Flow overview",
+      "eyebrow": "The flow at a glance",
+      "title": "Six phases. <em class='serif'>One request.</em>",
+      "note": "Follow the steps in order, or click a phase to jump to its first step."
+    },
+    "howto": {
+      "label": "How to read the screen",
+      "eyebrow": "Before you start",
+      "title": "How to read <em class='serif'>the screen.</em>",
+      "note": "Every office works in the same layout — only the sidebar and the actions you can take change.",
+      "items": [
+        {
+          "icon": "sidebar",
+          "title": "Office sidebar",
+          "text": "Choose the office or role you are acting for — requester, department head, Secretariat, Minister or admin office."
+        },
+        {
+          "icon": "bell",
+          "title": "Notification bell",
+          "text": "Alerts you when a request arrives or when a document set is ready for collection."
+        },
+        {
+          "icon": "list",
+          "title": "Request list",
+          "text": "Open a request by its number (e.g. MME-MS-000306). The status column shows where it is in the flow."
+        },
+        {
+          "icon": "file",
+          "title": "Document viewer",
+          "text": "Preview the request letter, mission letter and mission-phase letter; switch files from the tree on the left."
+        },
+        {
+          "icon": "pointer",
+          "title": "Red markers ① ② ⑦",
+          "text": "Each screenshot circles the exact control to use in that step with a red numbered marker."
+        },
+        {
+          "icon": "send",
+          "title": "Action bar",
+          "text": "Save, forward (“បញ្ជូនទៅមុខ”), confirm receipt or hand over documents with the blue button at bottom right."
+        }
+      ]
+    },
+    "closing": {
+      "label": "Guide complete",
+      "eyebrow": "Guide complete",
+      "title": "That’s the<br><em class='serif'>whole flow.</em>",
+      "lede": "From the first click to the returned, stamped document set — 38 steps across six offices, one request at a time.",
+      "contacts": [
+        {
+          "text": "mme.gov.kh",
+          "solid": true,
+          "arrow": true
+        },
+        {
+          "text": "Restart at step 1",
+          "jumpStep": 1
+        }
+      ],
+      "cardTitle": "Quick recap",
+      "steps": [
+        {
+          "num": "01",
+          "title": "Create & submit",
+          "text": "Steps 1–10 · Requester's office"
+        },
+        {
+          "num": "02",
+          "title": "Review & approve",
+          "text": "Steps 11–27 · Department, Secretariats, Minister, Secretary of State"
+        },
+        {
+          "num": "03",
+          "title": "Print, stamp & notify",
+          "text": "Steps 28–32 · Admin & general affairs office"
+        },
+        {
+          "num": "04",
+          "title": "Collect & return",
+          "text": "Steps 33–38 · Requester's office and admin office"
+        }
+      ],
+      "thanks": "Thank you",
+      "thanksSub": "— questions?"
+    }
+  },
+  "guide": {
+    "phases": [
+      {
+        "num": "01",
+        "name": "Create the request",
+        "summary": "Pick your office, choose the in-country mission service and complete the form: people, route, programme and files."
+      },
+      {
+        "num": "02",
+        "name": "Department review & Secretariat",
+        "summary": "The head of department agrees and forwards; the Secretariat verifies that the documents are valid."
+      },
+      {
+        "num": "03",
+        "name": "General Secretariat & Minister",
+        "summary": "The General Secretariat reviews and forwards the request; the Minister approves it and sets the assignment date."
+      },
+      {
+        "num": "04",
+        "name": "Secretary of State & sign-off",
+        "summary": "The Secretary of State office approves the mission letter; Secretariat checks it; General Secretariat signs off."
+      },
+      {
+        "num": "05",
+        "name": "Print, stamp & notify",
+        "summary": "The admin office prints and stamps the document set, prepares it for the requester and sends the notification."
+      },
+      {
+        "num": "06",
+        "name": "Collect, return & close",
+        "summary": "The requester confirms receipt and hands the documents back; the admin office confirms the returned set to close the loop."
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "phase": 1,
+        "image": "public/images/steps/step-01.png",
+        "title": "Open the <em class='serif'>request tracking</em> page",
+        "text": "Sign in and open “តាមដានសំណើ”. The left sidebar lists every office you can work in.",
+        "actor": "Requester's office"
+      },
+      {
+        "step": 2,
+        "phase": 1,
+        "image": "public/images/steps/step-02.png",
+        "title": "Pick your office and <em class='serif'>start a request</em>",
+        "text": "Select your office in the sidebar, then click “+ បង្កើតសំណើ” (Create request) — marked ①.",
+        "actor": "Requester's office"
+      },
+      {
+        "step": 3,
+        "phase": 1,
+        "image": "public/images/steps/step-03.png",
+        "title": "Choose the <em class='serif'>in-country mission</em> service",
+        "text": "From the menu, select “ស្នើសុំបេសកកម្មក្នុងប្រទេស” (in-country mission request) — marked ②.",
+        "actor": "Requester's office"
+      },
+      {
+        "step": 4,
+        "phase": 1,
+        "image": "public/images/steps/step-04.png",
+        "title": "Fill in the <em class='serif'>request information</em>",
+        "text": "Complete the requesting unit, request letter number and reference; the letter number is generated for you.",
+        "actor": "Requester's office"
+      },
+      {
+        "step": 5,
+        "phase": 1,
+        "image": "public/images/steps/step-05.png",
+        "title": "Select the <em class='serif'>participants</em>",
+        "text": "Click “ជ្រើសរើសអ្នកចូលរួម”, tick the staff joining the mission, then click “យល់ព្រម”.",
+        "actor": "Requester's office"
+      },
+      {
+        "step": 6,
+        "phase": 1,
+        "image": "public/images/steps/step-06.png",
+        "title": "Set roles for each <em class='serif'>participant</em>",
+        "text": "Click “កែប្រែ” on a row, set the role and tick “ប្រធានប្រតិភូ” or “អ្នកបើកបរ”, then confirm.",
+        "actor": "Requester's office"
+      },
+      {
+        "step": 7,
+        "phase": 1,
+        "image": "public/images/steps/step-07.png",
+        "title": "Add the <em class='serif'>mission location</em>",
+        "text": "In the mission section, click “បន្ថែមទីតាំង”, pick province, district, commune and village, then save.",
+        "actor": "Requester's office"
+      },
+      {
+        "step": 8,
+        "phase": 1,
+        "image": "public/images/steps/step-08.png",
+        "title": "Set the <em class='serif'>departure and destination</em>",
+        "text": "In “ជ្រើសរើសខេត្ត”, choose the departure point, destination and travel distance, then confirm.",
+        "actor": "Requester's office"
+      },
+      {
+        "step": 9,
+        "phase": 1,
+        "image": "public/images/steps/step-09.png",
+        "title": "Add more <em class='serif'>destinations</em> if needed",
+        "text": "Repeat “បន្ថែមទីតាំង” for every stop on the itinerary — the same selection window opens each time.",
+        "actor": "Requester's office"
+      },
+      {
+        "step": 10,
+        "phase": 1,
+        "image": "public/images/steps/step-10.png",
+        "title": "Review the form and <em class='serif'>submit</em>",
+        "text": "Complete dates, stay period, programme and notes, then click “បញ្ជូនសំណើ” — marked ④.",
+        "actor": "Requester's office",
+        "status": "Submitted"
+      },
+      {
+        "step": 11,
+        "phase": 2,
+        "image": "public/images/steps/step-11.png",
+        "title": "The request reaches the <em class='serif'>department</em>",
+        "text": "Sign in as the department head. The new request MME-MS-000306 appears at the top — marked ⑤.",
+        "actor": "Head of Department"
+      },
+      {
+        "step": 12,
+        "phase": 2,
+        "image": "public/images/steps/step-12.png",
+        "title": "Open the request and <em class='serif'>read the letter</em>",
+        "text": "Click the request to open “ព័ត៌មានលម្អិត” and review the generated “លិខិតស្នើសុំបេសកកម្ម”.",
+        "actor": "Head of Department"
+      },
+      {
+        "step": 13,
+        "phase": 2,
+        "image": "public/images/steps/step-13.png",
+        "title": "Agree, then <em class='serif'>forward</em> the request",
+        "text": "Under “ព័ត៌មានសម្រេច”, select “ឯកភាព”, add a comment if needed, and click “បញ្ជូនទៅមុខ” (⑦).",
+        "actor": "Head of Department",
+        "status": "Review & forward"
+      },
+      {
+        "step": 14,
+        "phase": 2,
+        "image": "public/images/steps/step-14.png",
+        "title": "The <em class='serif'>Secretariat</em> receives the request",
+        "text": "Sign in as “លេខាធិការដ្ឋាន”. The request now shows the status “ពិនិត្យ និងបញ្ជូន” — marked ⑧.",
+        "actor": "Secretariat",
+        "status": "Review & forward"
+      },
+      {
+        "step": 15,
+        "phase": 2,
+        "image": "public/images/steps/step-15.png",
+        "title": "Verify the documents and <em class='serif'>forward</em>",
+        "text": "Open “ពិនិត្យ និងបញ្ជូន”, select “ឯកសារត្រឹមត្រូវ” (documents valid), then click “បញ្ជូនទៅមុខ” (⑨).",
+        "actor": "Secretariat",
+        "status": "Awaiting General Secretariat"
+      },
+      {
+        "step": 16,
+        "phase": 3,
+        "image": "public/images/steps/step-16.png",
+        "title": "The <em class='serif'>General Secretariat</em> picks it up",
+        "text": "Switch to “អគ្គលេខាធិការដ្ឋាន”. The request waits for review and decision — marked ⑩.",
+        "actor": "General Secretariat",
+        "status": "Awaiting review & decision"
+      },
+      {
+        "step": 17,
+        "phase": 3,
+        "image": "public/images/steps/step-17.png",
+        "title": "Review and forward to the <em class='serif'>Minister</em>",
+        "text": "Open “ពិនិត្យសម្រេច”, confirm the signed letter, then click “បញ្ជូនទៅមុខ” — marked ⑫.",
+        "actor": "General Secretariat",
+        "status": "Awaiting Minister"
+      },
+      {
+        "step": 18,
+        "phase": 3,
+        "image": "public/images/steps/step-18.png",
+        "title": "The request reaches the <em class='serif'>Minister</em>",
+        "text": "Switch to “ឯកឧត្តមរដ្ឋមន្ត្រី”. The status reads “រង់ចាំឯកភាពពីឯកឧត្តមរដ្ឋមន្ត្រី” — marked ⑬.",
+        "actor": "Minister",
+        "status": "Awaiting Minister's approval"
+      },
+      {
+        "step": 19,
+        "phase": 3,
+        "image": "public/images/steps/step-19.png",
+        "title": "The Minister approves and <em class='serif'>forwards</em>",
+        "text": "Select “ឯកភាព”, confirm the date (25/12/2026) and click “បញ្ជូនទៅមុខ” — marked ⑮.",
+        "actor": "Minister",
+        "status": "Secretary of State review"
+      },
+      {
+        "step": 20,
+        "phase": 4,
+        "image": "public/images/steps/step-20.png",
+        "title": "<em class='serif'>Secretary of State</em> office receives it",
+        "text": "Switch to “រដ្ឋលេខាធិការទទួលបន្ទុកលិខិតបញ្ជារបេសកកម្ម”; the status is “រដ្ឋលេខាធិការពិនិត្យសម្រេច” — marked ⑯.",
+        "actor": "Secretary of State office",
+        "status": "Secretary of State review"
+      },
+      {
+        "step": 21,
+        "phase": 4,
+        "image": "public/images/steps/step-21.png",
+        "title": "Check the generated <em class='serif'>mission letter</em>",
+        "text": "The system issues “លិខិតបញ្ជាបេសកកម្ម” No. 17987. Review it beside the request letter.",
+        "actor": "Secretary of State office"
+      },
+      {
+        "step": 22,
+        "phase": 4,
+        "image": "public/images/steps/step-22.png",
+        "title": "Agree and send it back to the <em class='serif'>Secretariat</em>",
+        "text": "Select “ឯកភាព”, confirm the date, then click “បញ្ជូនទៅមុខ” — marked ⑱.",
+        "actor": "Secretary of State office",
+        "status": "Review & forward"
+      },
+      {
+        "step": 23,
+        "phase": 4,
+        "image": "public/images/steps/step-23.png",
+        "title": "The Secretariat <em class='serif'>checks the letter</em>",
+        "text": "Back in “លេខាធិការដ្ឋាន”, the request appears again with “ពិនិត្យ និងបញ្ជូន” — marked ⑲.",
+        "actor": "Secretariat",
+        "status": "Review & forward"
+      },
+      {
+        "step": 24,
+        "phase": 4,
+        "image": "public/images/steps/step-24.png",
+        "title": "Confirm the documents and <em class='serif'>forward</em>",
+        "text": "Open the detail, select “ឯកសារត្រឹមត្រូវ” (documents valid) and click “បញ្ជូនទៅមុខ” — marked ㉑.",
+        "actor": "Secretariat",
+        "status": "Awaiting sign-off"
+      },
+      {
+        "step": 25,
+        "phase": 4,
+        "image": "public/images/steps/step-25.png",
+        "title": "<em class='serif'>General Secretariat</em> signs off",
+        "text": "Switch to “អគ្គលេខាធិការដ្ឋាន”; the request is ready for the mission-phase letter — marked ㉒.",
+        "actor": "General Secretariat",
+        "status": "Sign-off in progress"
+      },
+      {
+        "step": 26,
+        "phase": 4,
+        "image": "public/images/steps/step-26.png",
+        "title": "Open the <em class='serif'>mission-phase letter</em>",
+        "text": "The document tree now holds three files: the mission-phase letter, “លិខិតបញ្ជាបេសកកម្ម” and the request letter.",
+        "actor": "General Secretariat"
+      },
+      {
+        "step": 27,
+        "phase": 4,
+        "image": "public/images/steps/step-27.png",
+        "title": "Sign off and forward to the <em class='serif'>admin office</em>",
+        "text": "Select “ឯកភាព”, confirm the date, then click “បញ្ជូនទៅមុខ” — marked ㉔.",
+        "actor": "General Secretariat",
+        "status": "For printing & stamping"
+      },
+      {
+        "step": 28,
+        "phase": 5,
+        "image": "public/images/steps/step-28.png",
+        "title": "<em class='serif'>Admin office</em> receives it for printing",
+        "text": "Switch to the admin & general affairs office; row 1 waits for printing and stamping — marked ㉕.",
+        "actor": "Admin & General Affairs",
+        "status": "For printing & stamping"
+      },
+      {
+        "step": 29,
+        "phase": 5,
+        "image": "public/images/steps/step-29.png",
+        "title": "Print and stamp the <em class='serif'>document set</em>",
+        "text": "Open “Print សំណុំឯកសារ និងបោះត្រា”, check the files, then click “បញ្ជូនទៅមុខ” — marked ㉗.",
+        "actor": "Admin & General Affairs",
+        "status": "Preparing document set"
+      },
+      {
+        "step": 30,
+        "phase": 5,
+        "image": "public/images/steps/step-30.png",
+        "title": "Prepare the set for the <em class='serif'>requester</em>",
+        "text": "Row 1 now shows “រៀបចំសំណុំឯកសារបេសកកម្មជូនអ្នកស្នើសុំ”. Open it — marked ㉘.",
+        "actor": "Admin & General Affairs",
+        "status": "Ready for requester"
+      },
+      {
+        "step": 31,
+        "phase": 5,
+        "image": "public/images/steps/step-31.png",
+        "title": "Send the prepared set <em class='serif'>forward</em>",
+        "text": "Confirm the three files, then click “បញ្ជូនទៅមុខ” — marked ㉚. A notification goes to the requester.",
+        "actor": "Admin & General Affairs",
+        "status": "Requester notified"
+      },
+      {
+        "step": 32,
+        "phase": 5,
+        "image": "public/images/steps/step-32.png",
+        "title": "Read the <em class='serif'>notification</em>",
+        "text": "“សារជូនដំណឹង” tells the requester's office the mission documents are ready at the admin office.",
+        "actor": "Requester's office",
+        "status": "Documents ready"
+      },
+      {
+        "step": 33,
+        "phase": 6,
+        "image": "public/images/steps/step-33.png",
+        "title": "The requester sees the set is <em class='serif'>ready</em>",
+        "text": "Switch to the requester's office; the status is now “ទទួលសំណុំឯកសារ” (highlighted in red).",
+        "actor": "Requester's office",
+        "status": "Document set received"
+      },
+      {
+        "step": 34,
+        "phase": 6,
+        "image": "public/images/steps/step-34.png",
+        "title": "Confirm <em class='serif'>receipt</em> of the documents",
+        "text": "Open “បានទទួលឯកសារ”, review the signed letter, then click the blue “បានទទួលឯកសារ” button — ㉝.",
+        "actor": "Requester's office",
+        "status": "Receipt confirmed"
+      },
+      {
+        "step": 35,
+        "phase": 6,
+        "image": "public/images/steps/step-35.png",
+        "title": "Status changes to <em class='serif'>waiting to hand over</em>",
+        "text": "Back in the list, the request now shows “រង់ចាំបញ្ជូនឯកសារ” (waiting to hand over the documents).",
+        "actor": "Requester's office",
+        "status": "Waiting to hand over"
+      },
+      {
+        "step": 36,
+        "phase": 6,
+        "image": "public/images/steps/step-36.png",
+        "title": "Hand the documents <em class='serif'>back</em>",
+        "text": "Open the request, then click the blue “ប្រគល់ឯកសារ” (hand over documents) button at the bottom right — ㊱.",
+        "actor": "Requester's office",
+        "status": "Documents handed over"
+      },
+      {
+        "step": 37,
+        "phase": 6,
+        "image": "public/images/steps/step-37.png",
+        "title": "The admin office <em class='serif'>receives the return</em>",
+        "text": "Switch back to the admin & general affairs office. The request shows “ទទួលសំណុំឯកសារ” — highlighted in red.",
+        "actor": "Admin & General Affairs",
+        "status": "Document set received"
+      },
+      {
+        "step": 38,
+        "phase": 6,
+        "image": "public/images/steps/step-38.png",
+        "title": "Confirm the returned set — <em class='serif'>flow complete</em>",
+        "text": "Open “បានទទួលឯកសារ”, check the returned set, then click the blue “បានទទួលឯកសារ” button — ㊴.",
+        "actor": "Admin & General Affairs",
+        "status": "Completed"
+      }
+    ]
+  }
+}

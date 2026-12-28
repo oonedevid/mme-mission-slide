@@ -1,0 +1,12 @@
+# OS / editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*~
+
+# Dependencies (none required for the deck, kept for future tooling)
+node_modules/
+
+# Local preview / scratch files
+*.log
