@@ -13,6 +13,16 @@ collecting and returning the stamped document set.
 **▶ Live presentation (GitHub Pages):** https://oonedevid.github.io/mme-mission-slide/
 **Repository:** https://github.com/oonedevid/mme-mission-slide
 
+### Deploying to Vercel
+
+The repo is a plain static site (no build step) and ships a `vercel.json` with cache headers, so Vercel
+serves the repository root as-is.
+
+- **CLI:** `npx vercel deploy --prod --yes` (after `npx vercel login`, or with `VERCEL_TOKEN` set).
+  `vercel.json` keeps `/locales/*` revalidated and caches `/assets/*` + `/public/images/*` for 7 days.
+- **Git integration:** import `oonedevid/mme-mission-slide` at https://vercel.com/new — no framework
+  preset, no build command, output directory = repository root, then every push to `main` auto-deploys.
+
 > New here? Open **`index.html`** (or the live link above). The earlier 12-slide strategic plan sample
 > deck is kept as [`strategy-sample.html`](strategy-sample.html).
 
